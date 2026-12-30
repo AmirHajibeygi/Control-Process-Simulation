@@ -4,6 +4,29 @@
 [Research portfolio](https://github.com/AmirHajibeygi) · [All projects](https://github.com/AmirHajibeygi?tab=repositories)
 
 ---
+
+<div align="center">
+
+<img src="Flow.PNG" alt="Butane–pentane distillation flowsheet from the project." width="680">
+
+<sub>Butane–pentane distillation flowsheet from the project.</sub>
+
+</div>
+
+## Project at a glance
+
+| | |
+| --- | --- |
+| **Problem** | How can a multistage distillation column be modeled and controlled as conditions change? |
+| **Method** | Use MATLAB column models and temperature- and pressure-control exercises with IAE and ITSE tuning cases. |
+| **Result and scope** | The repository presents the flowsheet, equations and controller scenarios; the supplied code needs further verification. |
+
+**Contents:** [Introduction](#introduction) · [Process goals](#process-goals) · [Control Strategies](#control-strategies) · [References](#references)
+
+**Related projects:** [neural distillation modeling](https://github.com/AmirHajibeygi/Methyl-Formate-Distillation-LSTM-Control) · [graphical distillation design](https://github.com/AmirHajibeygi/McCabe-Thiele-Unit-Operations)
+
+---
+
 Simulation of an nC4/nC5 distillation column using MATLAB, focusing on stabilizing a non-ideal system with tuned controllers. Includes full code (some parts need improvement) and a PDF detailing goals, challenges, and comparisons to William Luyben's Simulink model. Updates planned for future versions
 
 # Introduction

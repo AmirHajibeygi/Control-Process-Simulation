@@ -1,3 +1,30 @@
+# Dynamic Simulation and Control of a Distillation Column
+
+This repository contains MATLAB scripts for a binary **n-butane/n-pentane distillation-column** project. The project description considers stage balances and controller studies involving pressure and tray temperature, including IAE- and ITSE-based cases.
+
+![Distillation-column flowsheet](Flow.PNG)
+
+## Repository guide
+
+| Path | Contents |
+| --- | --- |
+| [Distillation_Column_V1.m](Distillation_Column_V1.m) | Initial MATLAB column-model script. |
+| [first_and_second_part/](first_and_second_part/) | Scripts for initial and closed-loop project cases, including `initalization.m`. |
+| [IAE_controlled/](IAE_controlled/) | Tray-temperature and IAE-related scripts. |
+| [ITSE_controled/](ITSE_controled/) | Tray-temperature model and ITSE PI controller scripts. |
+| [IAE_ITSE_pressure_controlled/](IAE_ITSE_pressure_controlled/) | Pressure-controller scripts for IAE and ITSE cases. |
+| [TRAY55TH_98PERCENT/](TRAY55TH_98PERCENT/) | Scripts for the stage-55/98% case. |
+| [README-REPORT.md](README-REPORT.md) | Detailed project notes, assumptions, equations and code excerpts. |
+
+## Requirements and current status
+
+- MATLAB is required for the `.m` files. The original project notes also discuss Simulink; exact version, toolboxes and any additional model files needed by each case have not yet been verified.
+- The scripts represent different stages and cases of the project. **A complete, tested execution procedure is not yet documented.** Inspect the relevant case files and their dependencies before running them.
+- In the initial root script, `L_W`, `h_band` and `t_span` are referenced without initialization in the inspected portion; it begins with `clear`. Review initialization, units and dependencies before treating the script as a runnable example.
+- The documentation and numerical results have not been independently validated for this documentation update. The original project description is retained below for context, including assumptions and statements that still require technical review.
+
+## Original project description
+
 # Control-Process-Simulation
 
 **PROCESS CONTROL · DISTILLATION**  
@@ -47,7 +74,7 @@ component is highest relative to the liquid phase. Let x be the mole
 fraction of the light component in the liquid phase and y be the mole 
 fraction of the light component in the vapor phase. For ideal mixtures, 
 the phase equilibrium relationship is modeled based on relative 
-Evapotranspiration by the following equation:
+volatility by the following equation:
 𝑦 =
 𝛼𝑥/(1 + (𝛼 − 1)𝑥) 
 where alpha represents the relative volatility. If we consider a 
